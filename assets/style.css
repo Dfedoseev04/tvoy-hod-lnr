@@ -41,3 +41,32 @@ main img{max-width:100%;object-fit:contain;object-position:center}
 
 .visual>.photo-link>.photo{height:auto;aspect-ratio:16/9;object-fit:contain}.detail>.photo-link>.photo{height:360px;object-fit:contain}.hero>.photo-link{align-self:center}
 @media(max-width:620px){.detail>.photo-link>.photo{height:300px}}
+
+/* Team hierarchy and portraits without padded frames. */
+.photo,.story .photo,.detail>.photo,.team-gallery img,.visual>.photo,.portrait-frame{background:transparent;border:0;box-shadow:none}
+.photo-link,.portrait-frame{background:transparent;border:0;padding:0;box-shadow:none}
+.hero>.photo-link>.team-photo{height:auto;aspect-ratio:auto}
+.person-card{margin:0;min-width:0}
+.portrait-frame{display:block;position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:6px}
+.portrait-frame img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center;border-radius:0}
+.portrait-frame.portrait-crop img{object-fit:cover;object-position:center}
+.portrait-frame.portrait-konik img{object-position:68% center}
+.person-card figcaption{margin-top:16px;line-height:1.5}
+.person-card figcaption strong{display:block;font-size:17px}
+.person-role{display:block;margin-top:5px;font-size:14px;color:var(--muted)}
+.team-leadership{display:grid;gap:42px;max-width:850px;margin:36px auto 50px}
+.team-coordinator{width:min(100%,300px);justify-self:center;text-align:center}
+.team-coordinator .person-role{color:#ac2b00;font-weight:700}
+.team-deputies{display:grid;grid-template-columns:repeat(2,minmax(0,300px));justify-content:center;gap:48px;text-align:center}
+.team-members{max-width:1050px;margin:0 auto;gap:34px}
+.team-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;max-width:1050px;margin:52px auto 0}
+.team-roster-person{padding-top:18px;border-top:1px solid var(--line)}
+.team-roster-person h3{font-family:Inter,Arial,sans-serif;font-size:17px;font-weight:700;letter-spacing:0}
+.team-roster-person p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+@media(max-width:800px){.team-roster{grid-template-columns:repeat(2,minmax(0,1fr))}.team-deputies{gap:26px}}
+@media(max-width:620px){.team-deputies{grid-template-columns:minmax(0,300px);gap:34px}.team-leadership{gap:34px}.team-members{gap:24px}.team-roster{gap:22px}}
+@media(max-width:420px){.team-roster{grid-template-columns:1fr}.portrait-frame{aspect-ratio:3/4}}
+
+.portrait-frame.portrait-krivtsov img{object-position:50% center}
+
+.person-card figcaption .person-role{font-size:14px;margin-top:5px}
