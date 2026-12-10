@@ -70,3 +70,12 @@ main img{max-width:100%;object-fit:contain;object-position:center}
 .portrait-frame.portrait-krivtsov img{object-position:50% center}
 
 .person-card figcaption .person-role{font-size:14px;margin-top:5px}
+
+/* Downloadable practice structures */
+.scenario-list{display:grid;gap:0;max-width:1100px;margin-inline:auto}
+.scenario-item{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:24px 0;border-bottom:1px solid #e5e7eb}
+.scenario-item h3{font-size:20px;margin:0 0 7px;line-height:1.35}
+.scenario-item p{font-size:15px;line-height:1.55;max-width:740px;margin:0;color:#58616d}
+.scenario-actions{display:flex;gap:12px 22px;flex-wrap:wrap;flex-shrink:0;max-width:260px}
+.section-head>p{max-width:850px;line-height:1.6}
+@media(max-width:760px){.scenario-item{align-items:flex-start;flex-direction:column;gap:16px}.scenario-item h3{font-size:18px}.scenario-actions{max-width:none}}
